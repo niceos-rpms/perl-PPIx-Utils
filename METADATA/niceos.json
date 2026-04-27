@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-ppix-utils:perl-ppix-utils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(B::Keywords) >= 1.09",
+      "perl(Data::Dumper)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(File::Spec)",
+      "perl(PPI) >= 1.250",
+      "perl(PPI::Dumper)",
+      "perl(Scalar::Util)",
+      "perl(Test::More) >= 0.88"
+    ],
+    "Requires": [
+      "perl(B::Keywords) >= 1.09",
+      "perl(PPI) >= 1.250"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-PPIx-Utils@0.004-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "dcf8ca9d7f5a702a3d5d30e88348d2e367939ef10e5a7cbdd39316797a66a387",
+  "metadata_format": 2,
+  "package_dir": "perl-PPIx-Utils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-PPIx-Utils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "PPIx-Utils-0.004.tar.gz",
+        "gost12": "b73ac3419521885f7b16d19eefdc080147816f16a130dc689337d76bf3cfc487",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "PPIx-Utils-0.004.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DB/DBOOK/PPIx-Utils-0.004.tar.gz",
+        "sha256": "336918d56ac9482d248d2ca6e79ed7f2cc67403fbdecdd73a9c414a034adb3cf",
+        "size": 34740,
+        "token": "https://cpan.metacpan.org/authors/id/D/DB/DBOOK/PPIx-Utils-0.004.tar.gz",
+        "wanted": "PPIx-Utils-0.004.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.004-1",
+    "gost12": "79620c716b3ce1d43b6444a7ef2f428e172382fd01eddb28a7c2fb89ec261dde",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-PPIx-Utils",
+    "preprocessed_sha256": "fa188f6b3a3e3d26c638aa30365641ce7f1698e5c131463fdbe4b7237136cb22",
+    "release": "1",
+    "sha256": "371506b3f8b9fd6c1c62d8f2d01416d92794ef5bf5e055bdba7105e344ceff03",
+    "summary": "Utility functions for PPI",
+    "url": "https://metacpan.org/release/PPIx-Utils/",
+    "version": "0.004"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "PPIx-Utils-0.004.tar.gz",
+      "gost12": "b73ac3419521885f7b16d19eefdc080147816f16a130dc689337d76bf3cfc487",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "PPIx-Utils-0.004.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DB/DBOOK/PPIx-Utils-0.004.tar.gz",
+      "sha256": "336918d56ac9482d248d2ca6e79ed7f2cc67403fbdecdd73a9c414a034adb3cf",
+      "size": 34740,
+      "token": "https://cpan.metacpan.org/authors/id/D/DB/DBOOK/PPIx-Utils-0.004.tar.gz",
+      "wanted": "PPIx-Utils-0.004.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-PPIx-Utils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.004-1",
+    "name": "perl-PPIx-Utils",
+    "release": "1",
+    "version": "0.004"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-PPIx-Utils.spec",
+    "gost12": "79620c716b3ce1d43b6444a7ef2f428e172382fd01eddb28a7c2fb89ec261dde",
+    "preprocessed_sha256": "fa188f6b3a3e3d26c638aa30365641ce7f1698e5c131463fdbe4b7237136cb22",
+    "sha256": "371506b3f8b9fd6c1c62d8f2d01416d92794ef5bf5e055bdba7105e344ceff03"
+  }
+}
